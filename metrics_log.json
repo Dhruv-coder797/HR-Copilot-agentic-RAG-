@@ -1,0 +1,25 @@
+[
+  {
+    "id": "REQ-0001",
+    "timestamp": "2026-12-13 23:31:39",
+    "query": "are there dragons in the office",
+    "answer": "I could not find an approved internal HR policy covering this question. To avoid guessing or citing unrelated external websites, I have abstained and logged this request for the Human HR Review Queue.",
+    "model": "openrouter/free",
+    "user": "admin (HR_ADMIN)",
+    "source_mode": "Abstained (No Policy Coverage)",
+    "cache_hit": false,
+    "total_latency_sec": 5.518,
+    "prompt_tokens": 449,
+    "completion_tokens": 214,
+    "cost_usd": 0.0,
+    "baseline_cost_usd": 0.003262,
+    "security_score": 100,
+    "security_blocked": false,
+    "confidence_pct": 45,
+    "confidence_threshold": 70,
+    "hallucination_passed": true,
+    "hallucination_status": "Abstained Safely",
+    "human_review_status": "Pending Review",
+    "reviewer_notes": ""
+  }
+]
