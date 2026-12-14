@@ -1,0 +1,14 @@
+{
+  "admin": {
+    "full_name": "HR Administrator",
+    "role": "HR_ADMIN",
+    "salt": "6fc0714cd26daa6d86b3e228275c0c27",
+    "password_hash": "1e1c3d53da8d23576b7e6d01fbbd758720f012ce5169237625e84feee1893407"
+  },
+  "employee": {
+    "full_name": "Acme Employee",
+    "role": "EMPLOYEE",
+    "salt": "3b2e4b8b42f3c9c3942f252710598f86",
+    "password_hash": "456f24f2f5713b1a5ac9f026261a82ad8aeb77a253d9b67cefd081db92c1d305"
+  }
+}

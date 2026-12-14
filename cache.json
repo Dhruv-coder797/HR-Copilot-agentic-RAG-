@@ -1,0 +1,56 @@
+{
+  "533cfc1dc44ec192": {
+    "query": "What is the INR 15,000 stipend for?",
+    "model_name": "openrouter/free",
+    "distance_threshold": 1.8,
+    "chunk_size": 900,
+    "chunk_overlap": 120,
+    "answer": "The INR 15,000 stipend is the IT and Home Office Setup Stipend. [Internal | code_of_conduct_and_benefits.txt, Page 1]  \nIt provides a one-time reimbursement of up to INR 15,000 to new joiners after completing 30 days of employment, for purchasing ergonomic home-office equipment such as a monitor, chair, keyboard, or desk lamp. [Internal | code_of_conduct_and_benefits.txt, Page 1]  \nOriginal GST invoices must be submitted within 60 days of purchase. [Internal | code_of_conduct_and_benefits.txt, Page 1]",
+    "source": "internal_policy",
+    "source_mode": "Internal Policy",
+    "citations": [
+      {
+        "type": "internal",
+        "source": "code_of_conduct_and_benefits.txt",
+        "page": 1,
+        "label": "[code_of_conduct_and_benefits.txt, Page 1]"
+      }
+    ],
+    "internal_chunks": [
+      {
+        "text": "3. Learning and Development (L&D) Stipend\nConfirmed employees are eligible for an annual Learning and Development stipend of INR 25,000 for job-relevant certifications, technical courses, conferences, or books. Pre-approval from the reporting manager is required before reimbursement via the HR portal.",
+        "source": "code_of_conduct_and_benefits.txt",
+        "page": 1,
+        "distance": 1.024,
+        "rrf_score": 0.0328,
+        "chunk_size": 900,
+        "chunk_overlap": 120
+      },
+      {
+        "text": "5. IT and Home Office Setup Stipend\nNew joiners receive a one-time reimbursement of up to INR 15,000 after completing 30 days of employment to purchase ergonomic home-office equipment such as a monitor, chair, keyboard, or desk lamp. Original GST invoices must be submitted within 60 days of purchase.",
+        "source": "code_of_conduct_and_benefits.txt",
+        "page": 1,
+        "distance": 1.194,
+        "rrf_score": 0.0323,
+        "chunk_size": 900,
+        "chunk_overlap": 120
+      },
+      {
+        "text": "2. Health Insurance Coverage\nAcme Corp provides comprehensive group medical insurance of INR 7,00,000 per family per year from day one of joining. The base company-paid policy covers the employee plus up to 3 dependents (spouse and children). Dependent parents may be added under an optional co-pay parental top-up plan during the April enrollment window.",
+        "source": "code_of_conduct_and_benefits.txt",
+        "page": 1,
+        "distance": 1.516,
+        "rrf_score": 0.0315,
+        "chunk_size": 900,
+        "chunk_overlap": 120
+      }
+    ],
+    "web_chunks": [],
+    "confidence_pct": 76,
+    "saved_prompt_tokens": 1403,
+    "saved_completion_tokens": 1865,
+    "hit_count": 0,
+    "created_at": "2026-12-14 10:34:51",
+    "last_hit_at": null
+  }
+}
